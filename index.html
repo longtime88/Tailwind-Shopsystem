@@ -1,0 +1,210 @@
+<!doctype html>
+<html class="scroll-smooth">
+<!-- Metadaten und Verbindungen zu externen Ressourcen -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--Schriftart von Google bereitstellung-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com"crossorigin>
+  <!--Schriftart von Google bereitstellung-->
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Text:ital@0;1&display=swap"
+    rel="stylesheet">
+  <link href="/dist/output.css" rel="stylesheet">
+  <script src="/script.js"></script>
+  <link rel="Manifest" href="/Manifest.json">
+  <script src="/snipcart.js"></script>
+  <script src="https://kit.fontawesome.com/349673f74d.js" crossorigin="anonymous"></script>
+  <meta name="theme-color" content="black">
+</head>
+<body>
+  <nav class="py-1 px-3 bg-black text-white top-0 z-10 flex">
+    <div>
+      <h1 class="text-2xl"><span class="italic"></span>SpringThoughts</h1>
+      <p class="text-slate-300 font-jim">luxury all the time</p>
+    </div>
+    <!--Wahrenkorbsymbol-->
+    <div class="ml-auto">
+      <button class="snipcart-checkout flex items-center relative">
+        <span class="snipcart-total-price text-sm">€0.00</span>
+        <i class="fa-solid fa-cart-shopping text-4xl p-2"></i>
+        <span class="snipcart-items-count absolute top-0 right-0 bg-blue-500 block w-5 h-5 text-xs rounded-full leading-5">0
+        </span>
+      </button>
+      <!--Warenkorbsymbol-->
+    </div>
+    <div class="pl-4 my-auto">
+      <button class="snipcart-customer-signin pl-4 border-l border-l-white">
+        <i class="fa-solid fa-user text-3xl"></i>
+      </button>
+    </div>
+  </nav>
+  <main>
+    <!--Hintergrund halbiert-->
+   <header class="flex bg-[u rl('/assets/hintergrund.png')] bg-cover h-[calc(100vh-71px)] min-h-[400px]">
+      <div class="m-auto text-center">
+        <h1 class="text-3xl mb-8"><span class="italic">Spring</span>Toughts</h1>
+        <h1 class="mb-8 drop-shadow-lg text-7xl text-red-950 decoration-black">LUNA &amp;
+        CLEAN</h1>
+        <p class="text-lg mb-8 drop-shadow-lg">
+          luxuriöses Design für jeden Anlass
+        </p>
+        <!--Button navigation-->
+        <nav>
+          <!--Handtasche-->  
+        <button id="btn-browse-collection"
+          class="bg-black text-white uppercase px-6 py-6 cursor-pointer font-bold rounded-md hover:bg-zinc-700 transition-colors">
+         Handtaschen
+        </button>
+         <!--Jacke-->
+        <button id="t-browse-JACKE"
+          class="bg-black text-white uppercase px-9 py-6 cursor-pointer font-bold rounded-md hover:bg-zinc-700 transition-colors">
+          Jacken
+        </button>
+        </nav>
+        <!--Button end navigation-->
+      </div>
+    </header>
+    <!--Handdtasche product 1 items-->
+    <section id="product-1" class="product md:flex flex-row-reverse max-w-screen-xl mx-auto p-20 items-center gap-6">
+      <div class="md:min-w-[30%] md:max-w-[30%]">
+        <img src="/assets/Fühlin_1.jpeg" alt="Frühling" class="rounded-full">
+      </div>
+      <div class="flex-grow">
+        <h1 class="text-7xl text-center">Appei</h1>
+        <p class="mt-8">
+          Die Alpen sind ein Symbol für natürliche Schönheit und bieten eine Vielzahl von Erlebnissen, die alpine
+          Eleganz
+          verkörpern. 
+          Sie zeichnen sich durch eine außergewöhnliche Flora und Fauna sowie traditionelle Architektur aus.
+          Kulinarische Genüsse, wie Raclette und Apfelstrudel, und vielfältige Freizeitmöglichkeiten, von Skifahren bis
+          Wandern,
+          tragen zur Attraktivität der Region bei. 
+        </p>
+        <p class="text-2xl flex text-center ">€79.99</p>
+          <!--Kaufbutton snipcart-->
+        <div class="flex justify-center">
+          <button data-item-id="Appei" data-item-price="79.99" data-item-description="Gemacht 
+          aus dem feinsten weißen Leder, ist diese Luxustasche von der ruhigen und unberührten Pracht der Berggipfel inspiriert."
+            data-item-image="/assets/Fühlin_1.jpeg" data-item-name="Appei" data-item-url="/"
+            class="snipcart-add-item bg-green-900 text-white uppercase w-72 px-9 py-4 font-bold rounded-md hover:bg-zinc-700 transition-colors">
+            kaufen
+            <!--Kaufbutton snipcart-->
+          </button>
+        </div>
+      </div>
+    </section>
+    <!--PRODUCT 2-->
+    <section id="product-2" class="product md:flex flex-row-reverse max-w-screen-xl mx-auto p-20 items-center gap-6">
+      <div class="md:min-w-[30%] md:max-w-[30%]">
+        <img src="/assets/Fühlin_2.jpeg" alt="Fühlin" class="rounded-full">
+      </div>
+        <div class="flex-grow">
+        <h1 class="text-7xl text-center">Rocke</h1>
+        <p class="mt-8">
+          Die neueste Luxus-Handtasche aus feinster Verarbeitung vereint Eleganz und Extravaganz. Mit ihrem weichen Fellbesatz und
+          exquisiten Details zieht sie alle Blicke auf sich. Die hochwertigen Materialien garantieren nicht nur Stil, sondern auch
+          Langlebigkeit. Perfekt für jeden Anlass, ob Abendveranstaltung oder Shopping-Tour.
+        </p>
+        <p class="text-2xl flex text-center ">€49.99</p>
+          <!--Kaufbutton snipcart-->
+          <div class="flex justify-center">
+          <button data-item-id="Rockefeller" 
+          data-item-price="49.99" 
+          data-item-description="Gemacht aus feinstem Fell aus der Natur."
+            data-item-image="/assets/Fühlin_2.jpeg" 
+            data-item-name="Rockefeller" 
+            data-item-url="/"
+            class="snipcart-add-item bg-green-900 text-white uppercase w-72 px-9 py-4 
+            font-bold rounded-md hover:bg-zinc-700 transition-colors">
+            kaufen
+            <!--Kaufbutton snipcart-->
+          </button>
+          </div>
+        </div>
+      </section>
+      <!--Product 3-->
+      <section id="products" class="product md:flex flex-row-reverse max-w-screen-xl mx-auto p-20 items-center gab-6">
+        <div class="md:min-w-[30%] md:max-w-[30%]">
+          <img src="assets/3.jpeg" alt="Ivory Icon" class="rounded-full">
+        </div>
+        <div class="flex-grow">
+          <h1 class="text-7xl text-center">Ivory ICON</h1>
+          <p class="mt-8">
+            Entdecken Sie die Ivory Icon Luxus-Handtasche – ein Meisterwerk zeitloser Eleganz. Diese außergewöhnliche Tasche aus
+            erstklassigem Leder überzeugt durch ihr luxuriöses Design, veredelt mit goldfarbenen Beschlägen. 
+          </p>
+          <p class="text-2xl flex text-center">€39.99</p>
+            <!--Kaufbutton snipcart-->
+          <div class="flex justify-center">
+            <button data-item-id="ivory-icon" data-item-price="39.99" data-item-description="Gemacht aus feinstem Leder aus der Natur."
+              data-item-image="/assets/2.jpeg" data-item-name="Ivory Icon" data-item-url="/"
+              class="snipcart-add-item bg-green-900 text-white uppercase w-72 px-9 py-4 font-bold rounded-md hover:bg-zinc-700 transition-colors">
+              kaufen
+              <!--Kaufbutton snipcart-->
+            </button>
+          </div>
+        </div>
+      </section>
+      <!--Jacke prduct 4 items-->
+      <section id="t-browse-jacke-section" 
+      class="product md:flex flex-row-reverse max-w-screen-xl mx-auto p-20 items-center gap-6">
+          <div class="md:min-w-[30%] md:max-w-[30%]">
+            <img src="assets/Jacke_1.jpeg" alt="Alpine" class="rounded-full">
+            </div>
+            <div class="flex-grow">
+            <h3 class="text-7xl text-center">Alpine</h3>
+            <p class="mt-8">
+              Die exklusive Luxusjacke vereint edles Design und höchsten Komfort. Gefertigt aus feinsten Materialien, bietet sie nicht
+              nur Wärme, sondern auch Stil auf höchstem Niveau. Mit aufwendigen Details und einer zeitlosen Silhouette ist sie ein
+              wahres Meisterwerk der Mode.
+            </p>
+            <p class="text-2xl flex text-center">€89.99</p>
+            <!--Kaufbutton snipcart-->
+            <div class="flex justify-center">
+            <button data-item-id="Alpine" data-item-price="69.99"
+              data-item-description="Neue Kolection aus der Fainrnes Frabrik oberbayern." 
+              data-item-image="/assets/jacke_1.jpeg" 
+              data-item-name="Alpine"
+              data-item-url="/"
+              class="snipcart-add-item bg-green-900 text-white font-bold uppercase w-72 px-9 py-4 rounded-md hover:bg-zinc-700 transition-colors">
+              kaufen
+              <!--Kaufbutton snipcart-->
+            </button>
+            </div>
+          </div>
+        </section>
+          <!--Product 5-->
+          <section id="t-browse-jacke-section" class="product md:flex flex-row-reverse max-w-screen-xl mx-auto p-20 items-center gab-6">
+            <div class="md:min-w-[30%] md:max-w-[30%]">
+            <img src="/assets/Jacke_2.jpeg" alt="Bianco" class="rounded-full">
+            </div>
+            <div class="flex-grow">
+            <h1 class="text-7xl text-center">Bianco</h1>
+            <p class="mt-8">
+            <p>
+              Der luxuriöse Anzug steht für erstklassige Schneiderkunst und makellosen Stil. Gefertigt aus den feinsten Stoffen,
+              garantiert er höchsten Tragekomfort und eine perfekte Passform. Mit seinem eleganten Schnitt und raffinierten Details
+              setzt er neue Maßstäbe in der Herrenmode.  
+            </p>
+            <span class="text-2xl flex text-center mb-5">€49.99</span>
+              <!--Kaufbutton snipcart-->
+              <div class="flex justify-center">
+              <button data-item-id="Bianco" data-item-price="49.99" 
+              data-item-description="Neue Kolection aus der Fainrnes Frabrik oberbayern."
+                data-item-image="/assets/Jacke_2.jpeg" 
+                data-item-name="Bianco" data-item-url="/"
+                class="snipcart-add-item bg-green-900 text-white uppercase w-72 font-bold px-9 py-4 rounded-s-md  hover:bg-zinc-700 transition-colors ">
+                kaufen
+              </button>
+              </div>
+            </div>
+          </section>
+            </div>
+          </section> 
+           <!--Kaufbutton snipcart-->     
+    </section>
+  </main>
+</body>
+</html>

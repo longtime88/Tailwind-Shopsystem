@@ -1,0 +1,38 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build Output
+dist/
+build/
+public/build/
+*.css.map
+*.js.map
+
+# Tailwind
+.tailwindcss/
+
+# PWA / Manifest
+public/icons/
+assets/icons/
+*.webmanifest
+*.cache
+
+# System
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.idea/
+
+# Cache
+.cache/
+*.tmp

@@ -1,0 +1,20 @@
+{
+  "short_name": "Tailwind Shop",
+  "name": "Web app",
+  "icons": [
+    {
+      "src": "/images/Herunterladen.webp",
+      "sizes": "192x192",
+      "type": "images/webp"
+    },
+    {
+      "src": "/images/OIP.webp",
+      "sizes": "512x512",
+      "type": "images/webp"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "black",
+  "background_color": "white"
+}
